@@ -25,6 +25,9 @@ urlpatterns = [
     path("", include("pages.urls")),
     path("ecommerce/", include("ecommerce.urls")),
     path("products/", include("products.urls")),
+    path("forms/", include("forms_test.urls")),
+    path("test_templates/", include("test_templates.urls")),
+    path("practica_templates/", include("practica_templates.urls")),
     path("admin/", admin.site.urls),
     path('ventas/', include('ventas.urls')),
 ]

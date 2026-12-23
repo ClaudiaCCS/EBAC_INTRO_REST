@@ -1,0 +1,22 @@
+
+{% extends "practica_templates/base.html" %}
+
+{% block title %}
+Componentes reutilizables
+{% endblock title %}
+
+{% block content %}
+
+{% include "practica_templates/includes/encabezado.html" with titulo="Nuestro catálogo" descripcion="Conoce nuestros productos disponibles." %}
+
+<div class="catalogo">
+
+    {% for producto in productos %}
+
+        {% include "practica_templates/includes/producto.html" with nombre=producto.nombre precio=producto.precio categoria=producto.categoria %}
+
+    {% endfor %}
+
+</div>
+
+{% endblock content %}

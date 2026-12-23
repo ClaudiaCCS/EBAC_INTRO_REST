@@ -1,0 +1,38 @@
+
+{% extends "practica_templates/base.html" %}
+
+{% block title %}
+Ciclos For en Django
+{% endblock title %}
+
+{% block content %}
+
+<h2>Catálogo de productos</h2>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Número</th>
+            <th>Producto</th>
+            <th>Clasificación</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for producto in productos %}
+        <tr>
+            <td>{{ forloop.counter }}</td>
+            <td>{{ producto }}</td>
+            <td>
+                {% if forloop.counter|divisibleby:2 %}
+                    Posición par
+                {% else %}
+                    Posición impar
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock content %}

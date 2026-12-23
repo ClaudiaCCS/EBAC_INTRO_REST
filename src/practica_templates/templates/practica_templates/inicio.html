@@ -1,0 +1,23 @@
+
+{% extends "practica_templates/base.html" %}
+
+{% block title %}
+Inicio - Django Templates
+{% endblock title %}
+
+{% block content %}
+    <h2>¡Bienvenidos!</h2>
+    <p>Esta es nuestra nueva aplicación de prácticas.</p>
+    <p>Estamos aprendiendo herencia de templates en Django.</p>
+    <p>
+        <a href="{% url 'filtros' %}">Practicar filtros</a>
+    </p>
+    <p>
+        <a href="{% url 'ciclos' %}">Practicar ciclos For</a>
+    </p>
+    <p>
+        <a href="{% url 'componentes' %}">
+            Ver componentes reutilizables
+        </a>
+    </p>
+{% endblock content %}

@@ -1,0 +1,30 @@
+
+{% extends "practica_templates/base.html" %}
+
+{% block title %}
+Ejemplos de filtros
+{% endblock title %}
+
+{% block content %}
+
+<h2>Práctica de filtros en Django</h2>
+
+<h3>Nombre del producto</h3>
+<p>{{ producto | title }}</p>
+
+<h3>Descripción en mayúsculas</h3>
+<p>{{ descripcion | upper }}</p>
+
+<h3>Descripción en minúsculas</h3>
+<p>{{ descripcion | lower }}</p>
+
+<h3>Precio original</h3>
+<p>${{ precio }}</p>
+
+<h3>Precio sin descuento</h3>
+<p>${{ precio | add:descuento }}</p>
+
+<h3>Fecha actual</h3>
+<p>{{ today | date:"d/m/Y" }}</p>
+
+{% endblock content %}

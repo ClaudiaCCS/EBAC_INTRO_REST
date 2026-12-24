@@ -28,6 +28,8 @@ urlpatterns = [
     path("forms/", include("forms_test.urls")),
     path("test_templates/", include("test_templates.urls")),
     path("practica_templates/", include("practica_templates.urls")),
+    path("api/v1/", include("api.urls")),
+    path('api_practica/', include('api_practica.urls')),
     path("admin/", admin.site.urls),
     path('ventas/', include('ventas.urls')),
 ]

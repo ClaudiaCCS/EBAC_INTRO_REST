@@ -44,12 +44,15 @@ INSTALLED_APPS = [
     "forms_test.apps.FormsTestConfig",
     "test_templates.apps.TestTemplatesConfig",
     "practica_templates.apps.PracticaTemplatesConfig",
+    "api_practica.apps.ApiPracticaConfig",
+    "api.apps.ApiConfig", 
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "rest_framework",
 ]
 
 MIDDLEWARE = [

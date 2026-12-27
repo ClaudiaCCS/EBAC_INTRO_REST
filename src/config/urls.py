@@ -29,6 +29,7 @@ urlpatterns = [
     path("test_templates/", include("test_templates.urls")),
     path("practica_templates/", include("practica_templates.urls")),
     path("api/v1/", include("api.urls")),
+    path("api/v2/", include("rest_examples.urls")),
     path('api_practica/', include('api_practica.urls')),
     path("admin/", admin.site.urls),
     path('ventas/', include('ventas.urls')),

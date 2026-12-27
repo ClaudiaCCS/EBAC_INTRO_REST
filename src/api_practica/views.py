@@ -1,6 +1,9 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from rest_framework import status
+from rest_framework import status, viewsets
+
+from ecommerce.models import ProductModel
+from .serializers import EcommerceProductSerializer
 
 from .models import Product
 from .serializers import ProductSerializer
@@ -92,3 +95,9 @@ class ProductAPIView(APIView):
             {"mensaje": "Producto eliminado correctamente"},
             status=status.HTTP_204_NO_CONTENT
         )
+
+
+
+class ProductViewSet(viewsets.ModelViewSet):
+    queryset = ProductModel.objects.all()
+    serializer_class = EcommerceProductSerializer

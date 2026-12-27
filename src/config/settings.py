@@ -45,6 +45,7 @@ INSTALLED_APPS = [
     "test_templates.apps.TestTemplatesConfig",
     "practica_templates.apps.PracticaTemplatesConfig",
     "api_practica.apps.ApiPracticaConfig",
+    "rest_examples.apps.RestExamplesConfig",
     "api.apps.ApiConfig", 
     "django.contrib.admin",
     "django.contrib.auth",

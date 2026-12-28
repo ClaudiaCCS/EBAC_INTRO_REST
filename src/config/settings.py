@@ -188,3 +188,10 @@ if DEBUG:
         "127.0.0.1",
         "10.0.2.2",
     ]
+
+
+REST_FRAMEWORK = {
+    'DEFAULT_RENDERER_CLASSES': [
+         'rest_framework.renderers.JSONRenderer',
+     ]
+ }

@@ -14,6 +14,10 @@ from .forms import ProductModelForm
 from .mixins import TemplateTitleMixin
 from .models import Product, DigitalProduct
 
+from rest_framework import generics
+from .pagination import ProductPagination, ProductLOPagination, ProductCPagination, PracticaPagination
+from .serializers import ProductSerializer
+
 class ProtectedListView(TemplateTitleMixin, LoginRequiredMixin, ListView):
     model = Product
     template_name = "products/product_list.html"
@@ -90,6 +94,11 @@ class ProductDetailView(DetailView):
 class ProtectedProductDetailView(LoginRequiredMixin, DetailView):
     model = Product
 
+
+class ProductListView(generics.ListAPIView):
+    queryset = Product.objects.all()
+    serializer_class = ProductSerializer
+    pagination_class = PracticaPagination
 
 
 
